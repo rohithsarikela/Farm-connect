@@ -1,0 +1,5 @@
+/* Dashboard page styles */
+h2 { margin-top:0; }
+.grid-2 > div:first-child .card { margin-bottom:12px; }
+.card h3 { margin-top:0; }
+@media (max-width:720px) { .grid-2 { grid-template-columns: 1fr; } }

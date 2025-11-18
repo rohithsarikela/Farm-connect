@@ -1,0 +1,6 @@
+/* Messages page */
+.grid-2 .card { min-height:320px; }
+.thread-item { margin-bottom:10px; }
+.thread-item .small { color:var(--muted); }
+.form-row select, .form-row input, .form-row textarea { width:100%; }
+@media (max-width:720px) { .grid-2 { grid-template-columns:1fr; } }

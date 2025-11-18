@@ -1,0 +1,12 @@
+/* Register page specific */
+.card { padding:22px; }
+.card h2 { margin-top:0; }
+.form-row label { font-weight:600; }
+.btn-block { width:100%; }
+@media (max-width:720px) { .card { padding:16px; } }
+
+/* hero + panel layout */
+.register-panel { display:flex; background:transparent; border-radius:12px; overflow:hidden; }
+.register-hero { flex:1; background-image: var(--hero-image), linear-gradient(135deg, rgba(11,120,255,0.12), rgba(6,182,212,0.06)); background-size:cover; background-position:center; min-height:280px; }
+.register-card { flex:1; }
+@media (max-width:720px) { .register-panel { flex-direction:column; } .register-hero { height:160px; } }

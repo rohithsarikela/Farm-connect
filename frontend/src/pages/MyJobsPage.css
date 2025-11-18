@@ -1,0 +1,4 @@
+/* My Jobs page */
+.card h4 { margin:0 0 6px 0; }
+.card .small { color:var(--muted); }
+@media (max-width:720px) { .card { padding:14px; } }

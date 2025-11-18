@@ -1,0 +1,8 @@
+/* Landing page tweaks */
+.container > .card h1 { font-size:2rem; margin:0 0 8px 0; }
+.container > .card p { margin:6px 0 12px 0; color:var(--muted); }
+.container .card + .card { margin-top:16px; }
+.btn + .btn { margin-left:8px; }
+@media (max-width:720px) {
+  .container { padding:12px; }
+}
